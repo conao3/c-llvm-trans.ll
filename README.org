@@ -1,12 +1,10 @@
-#+title: c-llvm-trans.ll
 #+author: conao3
 
-[[https://github.com/conao3/c-llvm-trans.ll][https://raw.githubusercontent.com/conao3/files/master/blob/headers/png/c-llvm-trans.ll.png]]
-[[https://github.com/conao3/c-llvm-trans.ll/blob/master/LICENSE][https://img.shields.io/github/license/conao3/c-llvm-trans.ll.svg?style=flat-square]]
-[[https://github.com/conao3/c-llvm-trans.ll/releases][https://img.shields.io/github/tag/conao3/c-llvm-trans.ll.svg?style=flat-square]]
-[[https://www.patreon.com/conao3][https://img.shields.io/badge/patreon-become%20a%20patron-orange.svg?logo=patreon&style=flat-square]]
-[[https://twitter.com/conao_3][https://img.shields.io/badge/twitter-@conao__3-blue.svg?logo=twitter&style=flat-square]]
-[[https://conao3-support.slack.com/join/shared_invite/zt-32da65wtx-MwzsDg8czOrO0wBuHo_tdQ][https://img.shields.io/badge/chat-on_slack-blue.svg?logo=slack&style=flat-square]]
+#+html: <p align="center"><img src="docs/assets/banner.png" alt="c-llvm-trans.ll: Compiled LLVM-IR files by Clang for learning LLVM" width="880"></p>
+#+html: <p align="center"><strong>Compiled LLVM-IR files by Clang for learning LLVM</strong></p>
+#+html: <p align="center"><a href="LICENSE"><img src="https://img.shields.io/github/license/conao3/c-llvm-trans.ll" alt="License"></a> <a href="https://github.com/conao3/c-llvm-trans.ll/stargazers"><img src="https://img.shields.io/github/stars/conao3/c-llvm-trans.ll?style=flat" alt="GitHub stars"></a></p>
+#+html: <p align="center"><a href="#getting-started">Getting Started</a> | <a href="#community-and-support">Community and Support</a> | <a href="#license">License</a></p>
+#+html: <h1>c-llvm-trans.ll</h1>
 
 * Overview
 
